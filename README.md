@@ -4,6 +4,16 @@ Data for three radial distribution network test systems — **37, 85 and 137 nod
 with the inputs for reliability assessment and the resulting nodal reliability indices,
 from research on multicriteria expansion planning of power distribution systems.
 
+## Source
+
+The workbooks come from the data of A. Tabares, G. Muñoz-Delgado, J. F. Franco,
+J. M. Arroyo and J. Contreras, _An Enhanced Algebraic Approach for the Analytical
+Reliability Assessment of Distribution Systems_ (IEEE Transactions on Power Systems,
+2019, [doi:10.1109/TPWRS.2019.2892507](https://doi.org/10.1109/TPWRS.2019.2892507)).
+The 37- and 85-node files are the original workbooks, unchanged. The 137-node file has
+its sheets in a different order, and its Nodal reliability indexes sheet adds the
+equations, the second set of indices and the relative differences described below.
+
 ## Repository contents
 
 | File                        | Nodes | Substation nodes | Load nodes | Branches | Base voltage |
@@ -34,10 +44,16 @@ Seven sheets describe each system:
   file this sheet also shows the equations for these indices and for SAIFI, SAIDI, ASAI
   and EENS, a second set of indices and the relative difference between the two sets.
 
-Each file also contains eight auxiliary sheets: `d`, `Datos Líneas`, `Datos Líneas 2`,
-`Viento`, `Transformadores`, `Distributed Generation`, `Nudos Candidatos` and `Hoja1`.
-They are identical in the three files and are not part of the system descriptions
-above: their line data do not match the branches of any of the three systems.
+Each file also keeps eight auxiliary sheets from the original workbooks, most of them
+named in Spanish: `d`, `Datos Líneas`, `Datos Líneas 2`, `Viento`, `Transformadores`,
+`Distributed Generation`, `Nudos Candidatos` and `Hoja1`. They are identical in the
+three files, as in every workbook of the original data, and describe none of the three
+systems above. `Datos Líneas` and `Datos Líneas 2` list the 151 branches of the
+138-node network in [DEP-TS-MDM](https://github.com/rvanguita/DEP-TS-MDM), numbered
+differently (substations 201–203 instead of 136–138), with the existing conductor and
+two alternatives. The other sheets hold planning data: substation transformers,
+conventional and wind generation with their candidate nodes, demand and wind-speed
+values for the 8,760 hours of a year, and tables over ten stages.
 
 ## Related repositories
 
@@ -59,3 +75,10 @@ If you use these data, please reference this repository:
 
 > R. V. Anguita Junior. _reliability-systems: distribution test systems with reliability
 > data_ [data set]. GitHub, 2026. https://github.com/rvanguita/reliability-systems
+
+The workbooks come from Tabares et al. (2019); please cite that article as well:
+
+> A. Tabares, G. Muñoz-Delgado, J. F. Franco, J. M. Arroyo and J. Contreras. An enhanced
+> algebraic approach for the analytical reliability assessment of distribution systems.
+> _IEEE Transactions on Power Systems_, 34(4):2870–2879, 2019.
+> https://doi.org/10.1109/TPWRS.2019.2892507
